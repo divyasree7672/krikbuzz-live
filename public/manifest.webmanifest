@@ -1,0 +1,21 @@
+{
+  "name": "Krikbuzz Live",
+  "short_name": "Krikbuzz",
+  "description": "Real-time cricket scores, AI commentary, over predictions and fan chat.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#040814",
+  "theme_color": "#040814",
+  "categories": ["sports", "entertainment"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Live match", "url": "/matches/demo", "description": "Jump straight to the live demo match" },
+    { "name": "Predictions", "url": "/predictions", "description": "Predict the next over" },
+    { "name": "Ask the Match", "url": "/ask", "description": "Ask the AI analyst about the match" }
+  ]
+}
